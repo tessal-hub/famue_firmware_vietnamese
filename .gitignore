@@ -1,0 +1,11 @@
+# Firmware/flash dumps are proprietary vendor data - do not publish
+*.bin
+*.bak
+*.fw
+*.font
+__pycache__/
+extracted/
+unpacked_ext_nor/
+unpacked_sdfs_k/
+custom_ext_nor/
+custom_ext_nor_v2/

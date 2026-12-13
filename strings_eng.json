@@ -1,0 +1,1582 @@
+{
+  "bt_app.eng": [
+    [
+      "STR1",
+      "Available Devices"
+    ],
+    [
+      "STR2",
+      "Paired Devices"
+    ]
+  ],
+  "common.eng": [
+    [
+      "STR1",
+      "Add a Bookmark"
+    ],
+    [
+      "STR2",
+      "Add to Playlist"
+    ],
+    [
+      "STR3",
+      "Alarm Clock"
+    ],
+    [
+      "STR4",
+      "Alarm Cycle"
+    ],
+    [
+      "STR5",
+      "Daily"
+    ],
+    [
+      "STR6",
+      "Once"
+    ],
+    [
+      "STR7",
+      "Weekly"
+    ],
+    [
+      "STR8",
+      "Work day"
+    ],
+    [
+      "STR9",
+      "Alarm Music"
+    ],
+    [
+      "STR10",
+      "Alarm Off"
+    ],
+    [
+      "STR11",
+      "Alarm On"
+    ],
+    [
+      "STR12",
+      "Alarm On/Off"
+    ],
+    [
+      "STR13",
+      "Alarm Time"
+    ],
+    [
+      "STR14",
+      "Alarm Volume"
+    ],
+    [
+      "STR15",
+      "Albums"
+    ],
+    [
+      "STR16",
+      "All Songs"
+    ],
+    [
+      "STR17",
+      "Auto Tune"
+    ],
+    [
+      "STR18",
+      "Auto tune?"
+    ],
+    [
+      "STR19",
+      "Autoplay Setting"
+    ],
+    [
+      "STR20",
+      "Backlight Timer"
+    ],
+    [
+      "STR21",
+      "Ordinary Frequency Band"
+    ],
+    [
+      "STR22",
+      "European Band"
+    ],
+    [
+      "STR23",
+      "Japan Band"
+    ],
+    [
+      "STR24",
+      "Radio Frequency Band"
+    ],
+    [
+      "STR25",
+      "Large font"
+    ],
+    [
+      "STR26",
+      "Bluetooth"
+    ],
+    [
+      "STR27",
+      "Bookmarks"
+    ],
+    [
+      "STR28",
+      "Resume Play"
+    ],
+    [
+      "STR29",
+      "Brightness"
+    ],
+    [
+      "STR30",
+      "Folder"
+    ],
+    [
+      "STR31",
+      "Bluetooth is off"
+    ],
+    [
+      "STR32",
+      "Pair"
+    ],
+    [
+      "STR33",
+      "Device Connected"
+    ],
+    [
+      "STR34",
+      "Connection Failed"
+    ],
+    [
+      "STR35",
+      "Please Disconnect First"
+    ],
+    [
+      "STR36",
+      "Bluetooth On/Off"
+    ],
+    [
+      "STR37",
+      "Paired Devices"
+    ],
+    [
+      "STR38",
+      "Unpair"
+    ],
+    [
+      "STR39",
+      "Cancel the Pairing"
+    ],
+    [
+      "STR40",
+      "Bluetooth file transfer"
+    ],
+    [
+      "STR41",
+      "Connecting Slaves"
+    ],
+    [
+      "STR42",
+      "Device List"
+    ],
+    [
+      "STR43",
+      "Bluetooth Off"
+    ],
+    [
+      "STR44",
+      "Bluetooth On"
+    ],
+    [
+      "STR45",
+      "Bluetooth Initialization Failed"
+    ],
+    [
+      "STR46",
+      "Open file exchange"
+    ],
+    [
+      "STR47",
+      "Bluetooth Enabled"
+    ],
+    [
+      "STR48",
+      "Connect"
+    ],
+    [
+      "STR49",
+      "Please Turn on Bluetooth"
+    ],
+    [
+      "STR50",
+      "Search Devices"
+    ],
+    [
+      "STR51",
+      "Search Complete!"
+    ],
+    [
+      "STR52",
+      "Searching for..."
+    ],
+    [
+      "STR53",
+      "No"
+    ],
+    [
+      "STR54",
+      "Cancel"
+    ],
+    [
+      "STR55",
+      "Confirm"
+    ],
+    [
+      "STR56",
+      "Yes"
+    ],
+    [
+      "STR57",
+      "Calculator"
+    ],
+    [
+      "STR58",
+      "Calendar"
+    ],
+    [
+      "STR59",
+      "Card Contents"
+    ],
+    [
+      "STR60",
+      "Card Error"
+    ],
+    [
+      "STR61",
+      "Card Out"
+    ],
+    [
+      "STR62",
+      "Please connect the slave"
+    ],
+    [
+      "STR63",
+      "Connecting…"
+    ],
+    [
+      "STR64",
+      "Update Playlists"
+    ],
+    [
+      "STR65",
+      "Date Setting"
+    ],
+    [
+      "STR66",
+      "Date and Time"
+    ],
+    [
+      "STR67",
+      "Day Month Year"
+    ],
+    [
+      "STR68",
+      "Date Formats"
+    ],
+    [
+      "STR69",
+      "Month Day Year"
+    ],
+    [
+      "STR70",
+      "Year Month Day"
+    ],
+    [
+      "STR71",
+      "Decode Failed!"
+    ],
+    [
+      "STR72",
+      "設定默認桌面"
+    ],
+    [
+      "STR73",
+      "設定默認屏保"
+    ],
+    [
+      "STR74",
+      "默認桌面"
+    ],
+    [
+      "STR75",
+      "Delete the Bookmark"
+    ],
+    [
+      "STR76",
+      "Delete from Playlist"
+    ],
+    [
+      "STR77",
+      "Clear All Presets"
+    ],
+    [
+      "STR78",
+      "Delete"
+    ],
+    [
+      "STR79",
+      "Delete All"
+    ],
+    [
+      "STR80",
+      "Delete All Files?"
+    ],
+    [
+      "STR81",
+      "All data will be deleted, continue?"
+    ],
+    [
+      "STR82",
+      "Unable to Delete!"
+    ],
+    [
+      "STR83",
+      "Delete %s"
+    ],
+    [
+      "STR84",
+      "Delete Finished!"
+    ],
+    [
+      "STR85",
+      "Clear the Preset"
+    ],
+    [
+      "STR86",
+      "Clear all presets?"
+    ],
+    [
+      "STR87",
+      "Clear preset %s?"
+    ],
+    [
+      "STR88",
+      "add failed!"
+    ],
+    [
+      "STR89",
+      "Added successfully!"
+    ],
+    [
+      "STR90",
+      "New words already exist!"
+    ],
+    [
+      "STR91",
+      "No dictionary files!"
+    ],
+    [
+      "STR92",
+      "Vocabulary not found!"
+    ],
+    [
+      "STR93",
+      "Word not found!"
+    ],
+    [
+      "STR94",
+      "Disk Error!"
+    ],
+    [
+      "STR95",
+      "Disk is Full!"
+    ],
+    [
+      "STR96",
+      "Not Enough Disk Space!"
+    ],
+    [
+      "STR97",
+      "Free Space: %s MB\nTotal Space: %s MB"
+    ],
+    [
+      "STR98",
+      "Disk Space"
+    ],
+    [
+      "STR99",
+      "Display Setting"
+    ],
+    [
+      "STR100",
+      "E-book"
+    ],
+    [
+      "STR101",
+      "Equalizer"
+    ],
+    [
+      "STR102",
+      "Classic"
+    ],
+    [
+      "STR103",
+      "Customize"
+    ],
+    [
+      "STR104",
+      "Electric"
+    ],
+    [
+      "STR105",
+      "Funk"
+    ],
+    [
+      "STR106",
+      "Hiphop"
+    ],
+    [
+      "STR107",
+      "Jazz"
+    ],
+    [
+      "STR108",
+      "Off"
+    ],
+    [
+      "STR109",
+      "Rock"
+    ],
+    [
+      "STR110",
+      "Factory Setting"
+    ],
+    [
+      "STR111",
+      "Error"
+    ],
+    [
+      "STR112",
+      "Favorites"
+    ],
+    [
+      "STR113",
+      "Favorites1"
+    ],
+    [
+      "STR114",
+      "Favorites10"
+    ],
+    [
+      "STR115",
+      "Favorites2"
+    ],
+    [
+      "STR116",
+      "Favorites3"
+    ],
+    [
+      "STR117",
+      "Favorites4"
+    ],
+    [
+      "STR118",
+      "Favorites5"
+    ],
+    [
+      "STR119",
+      "Favorites6"
+    ],
+    [
+      "STR120",
+      "Favorites7"
+    ],
+    [
+      "STR121",
+      "Favorites8"
+    ],
+    [
+      "STR122",
+      "Favorites9"
+    ],
+    [
+      "STR123",
+      "File exchange opened"
+    ],
+    [
+      "STR124",
+      "Verify Filename, Please Wait!"
+    ],
+    [
+      "STR125",
+      "No File"
+    ],
+    [
+      "STR126",
+      "File format not supported!"
+    ],
+    [
+      "STR127",
+      "File opening failed!"
+    ],
+    [
+      "STR128",
+      "File Saved"
+    ],
+    [
+      "STR129",
+      "File sending completed!"
+    ],
+    [
+      "STR130",
+      "File sending failed!"
+    ],
+    [
+      "STR131",
+      "File transfer in progress, please wait!"
+    ],
+    [
+      "STR132",
+      "The file is too large!"
+    ],
+    [
+      "STR133",
+      "Hardware Error !"
+    ],
+    [
+      "STR134",
+      "FM Recording Bit Rate"
+    ],
+    [
+      "STR135",
+      "Font size selection"
+    ],
+    [
+      "STR136",
+      "Format Device"
+    ],
+    [
+      "STR137",
+      "Format Failed!"
+    ],
+    [
+      "STR138",
+      "Information"
+    ],
+    [
+      "STR139",
+      "Languages"
+    ],
+    [
+      "STR140",
+      "عربي"
+    ],
+    [
+      "STR141",
+      "čeština"
+    ],
+    [
+      "STR142",
+      "Dansk"
+    ],
+    [
+      "STR143",
+      "Nederlands"
+    ],
+    [
+      "STR144",
+      "English"
+    ],
+    [
+      "STR145",
+      "Suomalainen"
+    ],
+    [
+      "STR146",
+      "Français"
+    ],
+    [
+      "STR147",
+      "Deutsch"
+    ],
+    [
+      "STR148",
+      "Ελληνικά"
+    ],
+    [
+      "STR149",
+      "עִברִית"
+    ],
+    [
+      "STR150",
+      "Magyar"
+    ],
+    [
+      "STR151",
+      "Bahasa indonesia"
+    ],
+    [
+      "STR152",
+      "Italiano"
+    ],
+    [
+      "STR153",
+      "日本語"
+    ],
+    [
+      "STR154",
+      "한국인"
+    ],
+    [
+      "STR155",
+      "Norsk"
+    ],
+    [
+      "STR156",
+      "Polski"
+    ],
+    [
+      "STR157",
+      "Português"
+    ],
+    [
+      "STR158",
+      "Română"
+    ],
+    [
+      "STR159",
+      "Russo"
+    ],
+    [
+      "STR160",
+      "简体中文"
+    ],
+    [
+      "STR161",
+      "Slovenský"
+    ],
+    [
+      "STR162",
+      "Español"
+    ],
+    [
+      "STR163",
+      "Svenska"
+    ],
+    [
+      "STR164",
+      "ไทย"
+    ],
+    [
+      "STR165",
+      "繁體中文"
+    ],
+    [
+      "STR166",
+      "Türkçe"
+    ],
+    [
+      "STR167",
+      "10 Seconds"
+    ],
+    [
+      "STR168",
+      "20 Seconds"
+    ],
+    [
+      "STR169",
+      "30 Seconds"
+    ],
+    [
+      "STR170",
+      "Always On"
+    ],
+    [
+      "STR171",
+      "Row spacing adjustment"
+    ],
+    [
+      "STR172",
+      "Disc Contents"
+    ],
+    [
+      "STR173",
+      "Manual Tune"
+    ],
+    [
+      "STR174",
+      "Bluetooth Information"
+    ],
+    [
+      "STR175",
+      "Notebook"
+    ],
+    [
+      "STR176",
+      "enter step counting"
+    ],
+    [
+      "STR177",
+      "delete history"
+    ],
+    [
+      "STR178",
+      "history record"
+    ],
+    [
+      "STR179",
+      "History 1"
+    ],
+    [
+      "STR180",
+      "History 2"
+    ],
+    [
+      "STR181",
+      "History 3"
+    ],
+    [
+      "STR182",
+      "History 4"
+    ],
+    [
+      "STR183",
+      "History 5"
+    ],
+    [
+      "STR184",
+      "History 6"
+    ],
+    [
+      "STR185",
+      "History 7"
+    ],
+    [
+      "STR186",
+      "History 8"
+    ],
+    [
+      "STR187",
+      "History 9"
+    ],
+    [
+      "STR188",
+      "Personal information"
+    ],
+    [
+      "STR189",
+      "height"
+    ],
+    [
+      "STR190",
+      "step size"
+    ],
+    [
+      "STR191",
+      "weight"
+    ],
+    [
+      "STR192",
+      "Frequency offset: 0x%s"
+    ],
+    [
+      "STR193",
+      "wrong password!"
+    ],
+    [
+      "STR194",
+      "Save steps?"
+    ],
+    [
+      "STR195",
+      "Station Already Exists!"
+    ],
+    [
+      "STR196",
+      "Station List is Full!"
+    ],
+    [
+      "STR197",
+      "Delete records?"
+    ],
+    [
+      "STR198",
+      "History not found!"
+    ],
+    [
+      "STR199",
+      "The vocabulary book is full!"
+    ],
+    [
+      "STR200",
+      "Music"
+    ],
+    [
+      "STR201",
+      "Please Insert a TF Card!"
+    ],
+    [
+      "STR202",
+      "No Radio Found!"
+    ],
+    [
+      "STR203",
+      "Off"
+    ],
+    [
+      "STR204",
+      "On"
+    ],
+    [
+      "STR205",
+      "Select Page"
+    ],
+    [
+      "STR206",
+      "Picture"
+    ],
+    [
+      "STR207",
+      "Play Modes"
+    ],
+    [
+      "STR208",
+      "Variable speed playback"
+    ],
+    [
+      "STR209",
+      "Player Information"
+    ],
+    [
+      "STR210",
+      "Version No.: %s\nSoftware Date: %s"
+    ],
+    [
+      "STR211",
+      "Now Playing"
+    ],
+    [
+      "STR212",
+      "Playlists"
+    ],
+    [
+      "STR213",
+      "Update Failed!"
+    ],
+    [
+      "STR214",
+      "Update Finished"
+    ],
+    [
+      "STR215",
+      "Please Save File First!"
+    ],
+    [
+      "STR216",
+      "Power-saving Shutdown"
+    ],
+    [
+      "STR217",
+      "FM Radio"
+    ],
+    [
+      "STR218",
+      "Connect headphones as radio antenna"
+    ],
+    [
+      "STR219",
+      "1024kbps"
+    ],
+    [
+      "STR220",
+      "128kbps"
+    ],
+    [
+      "STR221",
+      "1536kbps"
+    ],
+    [
+      "STR222",
+      "192kbps"
+    ],
+    [
+      "STR223",
+      "256kbps"
+    ],
+    [
+      "STR224",
+      "32kbps"
+    ],
+    [
+      "STR225",
+      "512kbps"
+    ],
+    [
+      "STR226",
+      "64kbps"
+    ],
+    [
+      "STR227",
+      "768kbps"
+    ],
+    [
+      "STR228",
+      "Recording Bit Rate"
+    ],
+    [
+      "STR229",
+      "Recording Files"
+    ],
+    [
+      "STR230",
+      "Recording Format"
+    ],
+    [
+      "STR231",
+      "MP3"
+    ],
+    [
+      "STR232",
+      "WAV"
+    ],
+    [
+      "STR233",
+      "Recording from"
+    ],
+    [
+      "STR234",
+      "Line in"
+    ],
+    [
+      "STR235",
+      "Microphone"
+    ],
+    [
+      "STR236",
+      "Voice control mode"
+    ],
+    [
+      "STR237",
+      "Voice control close"
+    ],
+    [
+      "STR238",
+      "Voice control open"
+    ],
+    [
+      "STR239",
+      "FM Recording Files"
+    ],
+    [
+      "STR240",
+      "Connecting, please waiting..."
+    ],
+    [
+      "STR241",
+      "Recorder"
+    ],
+    [
+      "STR242",
+      "Repeat Times"
+    ],
+    [
+      "STR243",
+      "Repeat interval"
+    ],
+    [
+      "STR244",
+      "Repeat mode"
+    ],
+    [
+      "STR245",
+      "Factory reset?"
+    ],
+    [
+      "STR246",
+      "Music in Card"
+    ],
+    [
+      "STR247",
+      "Built-in Ringtone"
+    ],
+    [
+      "STR248",
+      "Save to Preset Station"
+    ],
+    [
+      "STR249",
+      "Preset Stations"
+    ],
+    [
+      "STR250",
+      "Save %s to preset station?"
+    ],
+    [
+      "STR251",
+      "Digital Clock"
+    ],
+    [
+      "STR252",
+      "Analog Clock"
+    ],
+    [
+      "STR253",
+      "Screen Saver"
+    ],
+    [
+      "STR254",
+      "Setting"
+    ],
+    [
+      "STR255",
+      "設定日期"
+    ],
+    [
+      "STR256",
+      "Speaker On/Off"
+    ],
+    [
+      "STR257",
+      "Successfully set"
+    ],
+    [
+      "STR258",
+      "設定時間"
+    ],
+    [
+      "STR259",
+      "volume limit"
+    ],
+    [
+      "STR260",
+      "Timing Shutdown"
+    ],
+    [
+      "STR261",
+      "Shutdown settings"
+    ],
+    [
+      "STR262",
+      "Artists"
+    ],
+    [
+      "STR263",
+      "Small font"
+    ],
+    [
+      "STR264",
+      "File sending"
+    ],
+    [
+      "STR265",
+      "Send folder"
+    ],
+    [
+      "STR266",
+      "Mutual link successful %s"
+    ],
+    [
+      "STR267",
+      "Background Playback"
+    ],
+    [
+      "STR268",
+      "Start recording on the FM"
+    ],
+    [
+      "STR269",
+      "Stopwatch"
+    ],
+    [
+      "STR270",
+      "Genres"
+    ],
+    [
+      "STR271",
+      "Success!"
+    ],
+    [
+      "STR272",
+      "System Upgrade"
+    ],
+    [
+      "STR273",
+      "12 Hour Clock"
+    ],
+    [
+      "STR274",
+      "24 Hour Clock"
+    ],
+    [
+      "STR275",
+      "Time Setting"
+    ],
+    [
+      "STR276",
+      "Time Formats"
+    ],
+    [
+      "STR277",
+      "Go to Bookmark"
+    ],
+    [
+      "STR278",
+      "Tools"
+    ],
+    [
+      "STR279",
+      "Update Playlist"
+    ],
+    [
+      "STR280",
+      "Video"
+    ],
+    [
+      "STR281",
+      "Volume Limit"
+    ],
+    [
+      "STR282",
+      "Sound Setting"
+    ],
+    [
+      "STR283",
+      "Waiting…"
+    ],
+    [
+      "STR284",
+      "Update playlist?"
+    ],
+    [
+      "STR285",
+      "Save %s?"
+    ],
+    [
+      "STR286",
+      "Nothing"
+    ]
+  ],
+  "ebook.eng": [
+    [
+      "STR1",
+      "Bookmarks"
+    ],
+    [
+      "STR2",
+      "0/0"
+    ],
+    [
+      "STR3",
+      "Page:"
+    ]
+  ],
+  "launcher.eng": [
+    [
+      "STR1",
+      "Alarm  Clock"
+    ],
+    [
+      "STR2",
+      "Bluetooth"
+    ],
+    [
+      "STR3",
+      "Folder"
+    ],
+    [
+      "STR4",
+      "E-book"
+    ],
+    [
+      "STR5",
+      "Learn"
+    ],
+    [
+      "STR6",
+      "Picture"
+    ],
+    [
+      "STR7",
+      "FM Radio"
+    ],
+    [
+      "STR8",
+      "Recorder"
+    ],
+    [
+      "STR9",
+      "Setting"
+    ],
+    [
+      "STR10",
+      "Dictionary"
+    ],
+    [
+      "STR11",
+      "System"
+    ],
+    [
+      "STR12",
+      "Tools"
+    ],
+    [
+      "STR13",
+      "Music"
+    ]
+  ],
+  "music.eng": [
+    [
+      "STR1",
+      "Favorites1"
+    ],
+    [
+      "STR2",
+      "Favorites2"
+    ],
+    [
+      "STR3",
+      "Favorites3"
+    ],
+    [
+      "STR4",
+      "Favorites4"
+    ],
+    [
+      "STR5",
+      "Favorites5"
+    ],
+    [
+      "STR6",
+      "Favorites6"
+    ],
+    [
+      "STR7",
+      "Favorites7"
+    ],
+    [
+      "STR8",
+      "Favorites8"
+    ],
+    [
+      "STR9",
+      "Favorites9"
+    ],
+    [
+      "STR10",
+      "Favorites10"
+    ],
+    [
+      "STR11",
+      "Album"
+    ],
+    [
+      "STR12",
+      "All Songs"
+    ],
+    [
+      "STR13",
+      "Confirm"
+    ],
+    [
+      "STR14",
+      "Equalizer"
+    ],
+    [
+      "STR15",
+      "Favorites1"
+    ],
+    [
+      "STR16",
+      "Favorites10"
+    ],
+    [
+      "STR17",
+      "Favorites2"
+    ],
+    [
+      "STR18",
+      "Favorites3"
+    ],
+    [
+      "STR19",
+      "Favorites4"
+    ],
+    [
+      "STR20",
+      "Favorites5"
+    ],
+    [
+      "STR21",
+      "Favorites6"
+    ],
+    [
+      "STR22",
+      "Favorites7"
+    ],
+    [
+      "STR23",
+      "Favorites8"
+    ],
+    [
+      "STR24",
+      "Favorites9"
+    ],
+    [
+      "STR25",
+      "Artist"
+    ],
+    [
+      "STR26",
+      "Genre"
+    ]
+  ],
+  "picture.eng": [
+    [
+      "STR1",
+      "wallpaper"
+    ],
+    [
+      "STR2",
+      "Screen saver"
+    ]
+  ],
+  "popup.eng": [
+    [
+      "STR1",
+      "Yes"
+    ],
+    [
+      "STR2",
+      "take a nap"
+    ],
+    [
+      "STR3",
+      "Updating list..."
+    ],
+    [
+      "STR4",
+      "Update Finished"
+    ],
+    [
+      "STR5",
+      "Cancel"
+    ],
+    [
+      "STR6",
+      "Shutdown"
+    ],
+    [
+      "STR7",
+      "Reboot"
+    ],
+    [
+      "STR8",
+      "Charge"
+    ],
+    [
+      "STR9",
+      "Please select USB connect mode!"
+    ],
+    [
+      "STR10",
+      "Transfer"
+    ]
+  ],
+  "radio.eng": [
+    [
+      "STR1",
+      "FM Recording Files"
+    ]
+  ],
+  "record.eng": [
+    [
+      "STR1",
+      "NULL"
+    ],
+    [
+      "STR2",
+      "Recording Files"
+    ]
+  ],
+  "setting.eng": [
+    [
+      "STR1",
+      "NULL"
+    ],
+    [
+      "STR2",
+      "NULL"
+    ],
+    [
+      "STR3",
+      "NULL"
+    ],
+    [
+      "STR4",
+      "NULL"
+    ]
+  ],
+  "study.eng": [
+    [
+      "STR1",
+      "Chinese-English Dictionary"
+    ],
+    [
+      "STR2",
+      "Chinese Dictionary"
+    ],
+    [
+      "STR3",
+      "Idiom Dictionary"
+    ],
+    [
+      "STR4",
+      "Ancient Chinese Dictionary"
+    ],
+    [
+      "STR5",
+      "Mandarin dictionary"
+    ],
+    [
+      "STR6",
+      "Chinese dictionary"
+    ],
+    [
+      "STR7",
+      "provenance"
+    ],
+    [
+      "STR8",
+      "part of speech"
+    ],
+    [
+      "STR9",
+      "words"
+    ],
+    [
+      "STR10",
+      "polysyllabic"
+    ],
+    [
+      "STR11",
+      "polyphonic"
+    ],
+    [
+      "STR12",
+      "Paraphrase"
+    ],
+    [
+      "STR13",
+      "synonym"
+    ],
+    [
+      "STR14",
+      "usage"
+    ],
+    [
+      "STR15",
+      "in a sentence"
+    ],
+    [
+      "STR16",
+      "Dictionary"
+    ],
+    [
+      "STR17",
+      "English Dictionary"
+    ],
+    [
+      "STR18",
+      "Add to the word book"
+    ],
+    [
+      "STR19",
+      "Antonym"
+    ],
+    [
+      "STR20",
+      "Derivative words"
+    ],
+    [
+      "STR21",
+      "Learning new words"
+    ],
+    [
+      "STR22",
+      "Example sentence"
+    ],
+    [
+      "STR23",
+      "Word form"
+    ],
+    [
+      "STR24",
+      "Phonics"
+    ],
+    [
+      "STR25",
+      "EN | "
+    ],
+    [
+      "STR26",
+      "US | "
+    ],
+    [
+      "STR27",
+      "Phrase"
+    ],
+    [
+      "STR28",
+      "Synonym"
+    ],
+    [
+      "STR29",
+      "Word"
+    ],
+    [
+      "STR30",
+      "New word book"
+    ]
+  ],
+  "tools.eng": [
+    [
+      "STR1",
+      "NULL"
+    ],
+    [
+      "STR2",
+      "Alarm  Music"
+    ],
+    [
+      "STR3",
+      "Please enter content"
+    ],
+    [
+      "STR4",
+      "Please enter a title"
+    ]
+  ],
+  "udisk.eng": [
+    [
+      "STR1",
+      "Connected"
+    ],
+    [
+      "STR2",
+      "Download"
+    ],
+    [
+      "STR3",
+      "Data transfer, please wait..."
+    ],
+    [
+      "STR4",
+      "Uploading"
+    ]
+  ],
+  "upgrade.eng": [
+    [
+      "STR1",
+      "Upgrading..."
+    ]
+  ]
+}
