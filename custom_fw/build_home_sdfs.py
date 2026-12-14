@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Build clean, rock-solid bf01_sdfs_k_v2.bin for Famue D53:
+Build clean, rock-solid bf01_sdfs_k_v2.bin for Famue BF01:
 - Keeps launcher.res at exact stock size (10,708 B) and PIC2..PIC59 100% stock untouched!
 - Replaces ONLY PIC1 (240x360) in-place at 0x3c0 (<= 2,537 B LZ4-HC, verified with real liblz4)
   using the exact stock 1-bit high-contrast (0xFFFF bg / 0x0000 crisp artwork) format

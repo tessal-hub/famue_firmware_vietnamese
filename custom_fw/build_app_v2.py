@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build clean, 100% stock-stability debloated bf01_app_v2.bin for Famue D53:
+"""Build clean, 100% stock-stability debloated bf01_app_v2.bin for Famue BF01:
 - 100% stock apps & stability (zero custom apps, zero code-island overwrites).
 - Trims Settings -> Language menu @ 0x100ED3D4 to 3 languages:
     [English (1), Tiếng Việt (7 / zht slot), 简体中文 (0)].
