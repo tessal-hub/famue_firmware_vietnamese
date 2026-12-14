@@ -2,7 +2,13 @@
 
 Bộ công cụ Việt hóa giao diện, làm mới màn hình chính và tinh gọn (debloat) firmware cho máy nghe nhạc **Famue BF01** (SoC `Actions ATJ2158` / Cortex-M4, SPI NOR nội 4MB + Ext NOR 4MB).
 
-> **Lưu ý pháp lý & an toàn:** Repository này **không** chứa firmware, dump flash hay font bản quyền của hãng (đã `.gitignore`). Bạn cần tự dump từ chính máy **Famue BF01** của mình. **Luôn giữ bản sao lưu `*.bak` và tuyệt đối không ghi đè vùng `0x000000..0x014000` (bootloader/param/recovery).**
+> [!CAUTION]
+> **CẢNH BÁO QUAN TRỌNG – ĐỌC KỸ TRƯỚC KHI THỰC HIỆN:**
+> - **Nguy cơ hỏng máy (brick):** Can thiệp và ghi trực tiếp lên chip nhớ SPI NOR có thể làm máy **không khởi động được** nếu lỏng cáp USB, mất nguồn giữa chừng, sai phiên bản phần cứng hoặc ghi sai địa chỉ.
+> - **Chỉ dùng đúng thiết bị:** Chỉ áp dụng cho **Famue BF01** dùng SoC `Actions ATJ2158` (SPI NOR nội 4MB + Ext NOR 4MB). **Tuyệt đối không nạp** cho model khác hoặc phần cứng khác revision.
+> - **Bắt buộc sao lưu trước:** Luôn dump và cất giữ an toàn 2 file sao lưu gốc (`bf01_stock_4mb.bin.bak` và `bf01_ext_nor_4mb.bin.bak`) trước khi thực hiện bất kỳ lệnh ghi nào.
+> - **Vùng cấm ghi:** Tuyệt đối không xóa/ghi vào vùng `0x000000..0x014000` (`mbrec` / `param` / `recovery`).
+> - **Miễn trừ trách nhiệm & pháp lý:** Đây là dự án cộng đồng/nghiên cứu cá nhân, **không có bất kỳ bảo hành nào** — bạn tự chịu hoàn toàn trách nhiệm khi thao tác trên thiết bị của mình. Repository **không** chứa firmware, dump flash hay font bản quyền của hãng (đã `.gitignore`).
 
 ---
 
