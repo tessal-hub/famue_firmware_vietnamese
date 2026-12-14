@@ -21,9 +21,9 @@ SDFS_K_MAX = 0x0C8000
 PATCH_ADDR = 0x010155AC
 
 
-def switch_to_adfu():
+def switch_to_adfu() -> bool:
     if usb.core.find(idVendor=0x10D6, idProduct=0x10D6) is not None:
-        return
+        return False
     orig_out, orig_in = P.EP_OUT, P.EP_IN
     dev_msc = usb.core.find(idVendor=0x10D6, idProduct=0xB00B)
     if dev_msc is not None:
@@ -61,7 +61,9 @@ def switch_to_adfu():
             P.EP_OUT, P.EP_IN = orig_out, orig_in
             usb.util.dispose_resources(dev_msc)
         cli.wait_for_rom(15, log=lambda m: print(m, flush=True))
-        time.sleep(0.5)
+        time.sleep(1.2)
+        return True
+    return False
 
 
 def _upload_and_connect(dev):
@@ -95,50 +97,60 @@ def _upload_and_connect(dev):
 
 
 def connect_loader():
-    switch_to_adfu()
+    just_switched = switch_to_adfu()
     dev = usb.core.find(idVendor=0x10D6, idProduct=0x10D6)
     if dev is None:
         sys.exit("ERROR: Device 10d6:10d6 (ADFU) not found!")
 
-    # 1. Try reusing an already-running adfus_u session without re-configuring USB
-    try:
-        link = cli.UsbLink(dev)
-        sess = P.LoaderSession(link)
+    # 1. Only probe an already-running adfus_u session if we did NOT just reboot from MSC
+    #    (sending a 16-byte LoaderSession 'gf' packet to a fresh BootROM desyncs CBW state).
+    if not just_switched:
         try:
-            dev.clear_halt(P.EP_OUT)
-            dev.clear_halt(P.EP_IN)
+            link = cli.UsbLink(dev)
+            sess = P.LoaderSession(link)
+            try:
+                dev.clear_halt(P.EP_OUT)
+                dev.clear_halt(P.EP_IN)
+            except Exception:
+                pass
+            gf = sess.read_cmd(P.command("gf", length=2), 2)
+            print(f"adfus_u already active (gf={gf.hex(' ')})")
+            return sess
         except Exception:
             pass
-        gf = sess.read_cmd(P.command("gf", length=2), 2)
-        print(f"adfus_u already active (gf={gf.hex(' ')})")
-        return sess
-    except Exception:
-        pass
 
-    # 2. Fresh BootROM -> configure & upload adfus_u.bin directly (no unnecessary USB reset)
-    try:
-        return _upload_and_connect(dev)
-    except Exception as first_err:
-        # 3. Last resort: USB reset + wait up to 5s for re-enumeration + upload
-        try:
-            usb.util.dispose_resources(dev)
-            dev.reset()
-        except Exception:
-            pass
-        for _ in range(25):
-            time.sleep(0.2)
-            dev = usb.core.find(idVendor=0x10D6, idProduct=0x10D6)
-            if dev is not None:
-                break
-        if dev is None:
-            sys.exit(f"ERROR: Lost 10d6:10d6 after USB reset ({first_err})! Reconnect USB/reset device.")
+    # 2. Fresh BootROM -> configure & upload adfus_u.bin directly, with automatic USB-reset retry
+    last_err = None
+    for attempt in range(2):
+        if attempt > 0:
+            print(f"Retrying ADFU handshake after USB reset ({last_err})...", flush=True)
+            try:
+                usb.util.dispose_resources(dev)
+                dev.reset()
+            except Exception:
+                pass
+            time.sleep(1.0)
+            dev = None
+            for _ in range(25):
+                dev = usb.core.find(idVendor=0x10D6, idProduct=0x10D6)
+                if dev is not None:
+                    break
+                time.sleep(0.2)
+            if dev is None:
+                sys.exit(f"ERROR: Lost 10d6:10d6 after USB reset ({last_err})! Reconnect USB/reset device.")
         try:
             return _upload_and_connect(dev)
         except Exception as e:
-            sys.exit(
-                f"ERROR: Cannot talk to 10d6:10d6 ({e}).\n"
-                "Please unplug USB, hold Power ~8s to power off, then press Power (or plug USB) to enter ADFU, and re-run!"
-            )
+            last_err = e
+            try:
+                usb.util.dispose_resources(dev)
+            except Exception:
+                pass
+
+    sys.exit(
+        f"ERROR: Cannot talk to 10d6:10d6 ({last_err}).\n"
+        "Please unplug USB, hold Power ~8s to power off, then press Power (or plug USB) to enter ADFU, and re-run!"
+    )
 
 
 def flash_and_verify(sess, base_nor: int, data: bytes, label: str):

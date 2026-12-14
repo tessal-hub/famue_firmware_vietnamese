@@ -14,8 +14,8 @@ Bộ công cụ Việt hóa giao diện, làm mới màn hình chính và tinh g
 
 ## Tính năng chính
 
-1. **Việt hóa giao diện đầy đủ + Font tiếng Việt có dấu**
-   - Bổ sung bộ font tiếng Việt đầy đủ dấu cho phân vùng `/EXNOR:A` (`build_flash_vi.py`).
+1. **Việt hóa giao diện đầy đủ + Font tiếng Việt + Đọc sách E-book tiếng Việt**
+   - Bổ sung bộ font tiếng Việt đầy đủ dấu cho phân vùng `/EXNOR:A` (`build_flash_vi.py`) — giúp hiển thị **sách E-book tiếng Việt (`.txt` UTF-8 có dấu)**, tên bài hát tiếng Việt và toàn bộ giao diện không còn lỗi ô vuông/mất dấu.
    - Việt hóa toàn bộ chuỗi giao diện hệ thống trong slot ngôn ngữ `zht` (`common.zht`, `launcher.zht`, `music.zht`, `ebook.zht`, `tools.zht`, `bt_app.zht`, `radio.zht`, `record.zht`, `study.zht`, `popup.zht`...).
 2. **Giao diện màn hình chính mới (sắc nét, ổn định 100% RAM gốc)**
    - Thiết kế lại nền thẻ ứng dụng `PIC1` (`240×360`, 1-bit độ tương phản cao, nén `liblz4-HC` mức 12 vừa khít slot gốc `≤ 2,537 B`, giữ nguyên kích thước `launcher.res = 10,708 B` và RAM `pool 0` chuẩn gốc).
@@ -131,8 +131,8 @@ Sau khi máy khởi động lại: vào **Settings → Language → Tiếng Vi�
   ```
 
 #### Xử lý khi USB không phản hồi / không thấy `10d6:10d6`
-- Nếu script báo lỗi USB I/O hoặc không tìm thấy `10d6:10d6`: rút cáp USB, **giữ nút Nguồn ~8 giây** để tắt hẳn máy, sau đó cắm lại cáp USB (hoặc bật nguồn lại) rồi chạy lại lệnh nạp.
-- Nếu chạy lần đầu từ MSC sang ADFU bị báo `adfus_u readback mismatch`, chỉ cần chạy lại đúng lệnh `flash_v2.py` thêm 1 lần nữa khi máy đã đứng sẵn ở `10d6:10d6`.
+- Script `flash_v2.py` hỗ trợ tự động chuyển `10d6:b00b → 10d6:10d6` và tự thử lại trong **1 lần chạy duy nhất**.
+- Nếu máy bị treo USB hoặc không thấy `10d6:10d6`: rút cáp USB, **giữ nút Nguồn ~8 giây** để tắt hẳn máy, sau đó cắm lại cáp USB (hoặc bật nguồn lại) rồi chạy lại lệnh nạp.
 
 ---
 
